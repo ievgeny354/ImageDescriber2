@@ -11,5 +11,9 @@ export default defineConfig({
     hmr: {
       port: 3000,
     },
+
+  },
+  optimizeDeps: {
+    exclude: ['@huggingface/transformers'],
   },
 });
